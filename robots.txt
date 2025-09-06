@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /uploads/
+Disallow: /config.php
+Disallow: /setup.sql
+Disallow: /init_db.php
+Disallow: /kelola_admin.php
+Disallow: /dashboard_admin.php
+Disallow: /data_pendaftar.php
+Disallow: /login_admin.php
+
+Sitemap: http://localhost/ppdb2/sitemap.xml
